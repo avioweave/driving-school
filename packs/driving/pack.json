@@ -1,0 +1,55 @@
+{
+  "$comment": "The driving pack: AvioWeave Driving School (working codename, not yet confirmed by Lewis). Points at packs/driving/courses and packs/driving/catalog.json. Paths are relative to this file.",
+  "id": "driving",
+  "title": "AvioWeave Driving School (working codename)",
+  "brand": {
+    "name": "AvioWeave",
+    "accent": "Weave",
+    "product": "Driving School"
+  },
+  "tagline": "Free study for US driver's licensing in your browser: pick a topic and drill it until it sticks.",
+  "description": "Free, interactive study for US driver's licensing in your browser, Virginia DMV and FMCSA as the home-state/federal baseline: the noncommercial license ladder (permit to standard license) now, with CDL, motorcycle, towing, IDP and more on the way.",
+  "palette": {
+    "--bg": "#14110a",
+    "--panel": "#241e10",
+    "--panel-2": "#2e2614",
+    "--line": "#4a3d1f",
+    "--accent": "#f2a900",
+    "--accent-ink": "#201800",
+    "--l-bg": "#14110a",
+    "--l-card": "#241e10",
+    "--l-line": "#4a3d1f",
+    "--l-accent": "#f2a900"
+  },
+  "catalog": "catalog.json",
+  "courses": "courses/index.js",
+  "art": "art/",
+  "storage": {
+    "id": "avioweave-driving-school",
+    "format": "avioweave-driving-school-progress"
+  },
+  "about": [
+    "A study aid for US driver's licensing, built on the same drill engine as AvioWeave Ground School (flight training) and AvioWeave Boating School (boating safety): pick a topic and it teaches each new idea before testing it, then keeps bringing back whatever you still miss.",
+    "Virginia (Lewis Moten's home state) is the baseline, fact-checked live against the Virginia DMV driver's manual and Code of Virginia Title 46.2, plus 49 CFR Parts 383/390-397 (FMCSA) for anything commercial. Other states differ on many of these rules; this is a study aid, not a substitute for your own state's DMV manual or a legal document.",
+    "\"AvioWeave Driving School\" is a working codename, not yet confirmed by Lewis Moten."
+  ],
+  "credits": [
+    {
+      "what": "Drill engine",
+      "who": "Shared with AvioWeave Ground School and AvioWeave Boating School (copied in for now; see README)",
+      "license": "MIT"
+    },
+    {
+      "what": "License-ladder stage badges",
+      "who": "Drawn for this pack"
+    }
+  ],
+  "docs": "https://github.com/avioweave/driving-school/blob/main/docs/BUILD-YOUR-OWN.md",
+  "meta": {
+    "url": "https://avioweave.github.io/driving-school/",
+    "image": "https://avioweave.github.io/driving-school/docs/social-preview.jpg",
+    "imageWidth": 1280,
+    "imageHeight": 640,
+    "imageAlt": "AvioWeave Driving School (working codename): a steering wheel and road stripes"
+  }
+}

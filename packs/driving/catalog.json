@@ -1,0 +1,81 @@
+{
+  "$comment": "The course catalog for the driving pack: what the landing page, the catalog pages and the Progress view show. A course whose id is in courses/index.js shows as released by itself; never type \"released\". AvioWeave Driving School is a working codename, not yet confirmed by Lewis.",
+  "statuses": { "released": "Released", "building": "Building", "planned": "Coming soon", "considering": "Considering", "bonus": "Bonus" },
+  "sections": [
+    { "id": "curriculum", "title": "Courses", "line": "The courses in teaching order.", "plannedLine": "Next on the list." }
+  ],
+  "groups": [
+    { "slug": "noncommercial", "title": "Noncommercial licensing", "order": 1, "art": null, "line": "The ladder every driver climbs: permit, provisional, standard license, and what a restricted license actually is." },
+    { "slug": "commercial", "title": "Commercial Driver's License (CDL)", "order": 2, "art": null, "line": "What it takes to drive for a living: the CDL classes and endorsements, under 49 CFR." },
+    { "slug": "specialty", "title": "Specialty licenses", "order": 3, "art": null, "line": "Motorcycle, chauffeur/livery, and the International Driving Permit." },
+    { "slug": "other-ways", "title": "Other ways to get around", "order": 4, "art": null, "line": "No license required, but real rules: bicycles, mopeds, e-bikes, and what to expect in a traffic stop." }
+  ],
+  "paths": [
+    { "id": "virginia-driver", "title": "Virginia driver licensing, start to finish", "line": "The topics a new Virginia driver and a commercial driver eventually run into (study aid only; this does not issue any credential).", "courses": ["license-ladder", "cdl-basics", "cdl-endorsements", "motorcycle-class-m", "chauffeur-livery", "noncommercial-towing", "idp", "traffic-stops-safety", "bicycles-mopeds-ebikes"] }
+  ],
+  "courses": [
+    {
+      "id": "license-ladder", "title": "Noncommercial license ladder", "section": "curriculum", "status": "building", "group": "noncommercial",
+      "summary": "Learner's permit to provisional to standard license: what each stage restricts, what it requires, and how you move up.",
+      "notes": "",
+      "cover": ["Learner's permit: age, supervision, hours log", "Provisional license: passenger and curfew limits", "How restrictions expire at 18", "Getting a first license as an adult", "What a Virginia \"restricted license\" really is (court-ordered, not a farm exemption)"],
+      "related": ["noncommercial-towing"], "sources": ["Code of Virginia Title 46.2, Chapter 3", "Virginia DMV Driver's Manual"], "art": false
+    },
+    {
+      "id": "cdl-basics", "title": "Commercial Driver's License (CDL) basics", "section": "curriculum", "status": "planned", "group": "commercial",
+      "summary": "Class A, B and C: the weight and passenger thresholds that decide which CDL class you need, and the knowledge/skills test structure.",
+      "notes": "Planned: Class A (combination \u226926,001 lb GCWR towing a trailer >10,000 lb), Class B (single vehicle \u226926,001 lb GVWR), Class C (placarded hazmat or 16+ passengers, under the A/B weight threshold) \u2014 49 CFR 383.91.",
+      "cover": ["Class A vs. B vs. C", "Why the weight thresholds exist", "Knowledge and skills test structure"],
+      "related": ["cdl-endorsements", "noncommercial-towing"], "sources": ["49 CFR Part 383 (FMCSA)"], "art": false
+    },
+    {
+      "id": "cdl-endorsements", "title": "CDL endorsements", "section": "curriculum", "status": "planned", "group": "commercial",
+      "summary": "H, N, P, S, T and X: what each endorsement actually certifies, and why H requires a TSA background check.",
+      "notes": "Planned: H (hazardous materials, TSA background check required), N (tank vehicles), P (passenger), S (school bus, requires P), T (double/triple trailers), X (H+N combined).",
+      "cover": ["H, N, P, S, T, X letters", "What each certifies", "The TSA check behind H"],
+      "related": ["cdl-basics"], "sources": ["49 CFR Part 383 (FMCSA)"], "art": false
+    },
+    {
+      "id": "motorcycle-class-m", "title": "Motorcycle (Class M)", "section": "curriculum", "status": "planned", "group": "specialty",
+      "summary": "The separate motorcycle skills test and permit restrictions, plus lane positioning and countersteering basics.",
+      "notes": "Content-only: no claim this app satisfies any state's required motorcycle training course.",
+      "cover": ["Motorcycle permit vs. endorsement", "Lane positioning", "Countersteering basics"],
+      "related": [], "sources": ["Virginia DMV Driver's Manual (motorcycle chapter)"], "art": false
+    },
+    {
+      "id": "chauffeur-livery", "title": "Chauffeur / livery / for-hire", "section": "curriculum", "status": "planned", "group": "specialty",
+      "summary": "State-specific added requirements for taxi, limo and rideshare-for-hire driving \u2014 this varies a lot by state.",
+      "notes": "Planned: flagged clearly as state-by-state, not one national rule.",
+      "cover": ["Where chauffeur permits apply", "How it differs from a personal license", "Rideshare vs. taxi/limo rules"],
+      "related": [], "sources": ["State DMV/TNC regulations (varies by state)"], "art": false
+    },
+    {
+      "id": "noncommercial-towing", "title": "Noncommercial Class A/B and trailer towing", "section": "curriculum", "status": "planned", "group": "noncommercial",
+      "summary": "The line between \"still noncommercial\" and \"now you need a CDL\": gross combination weight rating math, trailer brakes and lighting.",
+      "notes": "Planned: GCWR math, the noncommercial exemptions in 49 CFR 383.3, trailer brake and lighting basics.",
+      "cover": ["GCWR math", "Noncommercial exemptions", "Trailer brakes and lighting"],
+      "related": ["cdl-basics", "license-ladder"], "sources": ["49 CFR 383.3 (FMCSA)", "Code of Virginia Title 46.2"], "art": false
+    },
+    {
+      "id": "idp", "title": "International Driving Permit (IDP)", "section": "curriculum", "status": "planned", "group": "specialty",
+      "summary": "What an IDP actually is (a translation document, not a separate license), who issues it in the US, and when it's required abroad.",
+      "notes": "Planned.",
+      "cover": ["What an IDP is (and isn't)", "Who issues it in the US (AAA/AATA)", "When it's actually required"],
+      "related": [], "sources": ["US Department of State", "AAA"], "art": false
+    },
+    {
+      "id": "traffic-stops-safety", "title": "Traffic stops: what to expect and how to stay safe", "section": "curriculum", "status": "planned", "group": "other-ways",
+      "summary": "A civilian-facing explainer, from the driver's own side: signal, pull right, stay in the vehicle, hands visible, license and registration ready.",
+      "notes": "Planned: public-safety material only, sourced from state DMV manuals' own \"if you're pulled over\" sections and NHTSA public guidance \u2014 never framed from a law-enforcement-tactics angle.",
+      "cover": ["Signal and pull over safely", "What to expect, step by step", "Your documents and your rights"],
+      "related": [], "sources": ["Virginia DMV Driver's Manual", "NHTSA.gov"], "art": false
+    },
+    {
+      "id": "bicycles-mopeds-ebikes", "title": "Bicycles, mopeds and e-bikes", "section": "curriculum", "status": "planned", "group": "other-ways",
+      "summary": "No license required, but real rules: where you may ride, lights at night, e-bike class definitions, helmet laws and hand signals.",
+      "notes": "Planned: federal CPSC Class 1-3 e-bike taxonomy by motor wattage/speed, but state vehicle codes diverge sharply on where each class may ride \u2014 flagged by state.",
+      "cover": ["Bike lane vs. road vs. sidewalk rules", "Lights and reflectors at night", "E-bike Class 1-3 definitions", "Helmet laws and hand signals"],
+      "related": [], "sources": ["Code of Virginia Title 46.2", "16 CFR 1512.2 (CPSC low-speed electric bicycle definition)"], "art": false
+    }
+  ]
+}

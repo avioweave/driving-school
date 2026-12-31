@@ -1,0 +1,42 @@
+{
+  "name": "@avioweave/driving-school",
+  "version": "0.1.0",
+  "description": "AvioWeave Driving School (working codename, not yet confirmed by Lewis Moten). A browser driver's-licensing trainer: the noncommercial license ladder now, with CDL, motorcycle, towing, IDP and more on the way. Part of the AvioWeave family.",
+  "type": "module",
+  "files": [
+    "src/",
+    "vendor/",
+    "packs/",
+    "templates/",
+    "docs/",
+    "index.html",
+    "style.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:course": "node scripts/test.mjs course",
+    "test:framework": "node scripts/test.mjs framework",
+    "test:all": "node scripts/test.mjs all",
+    "test:live": "node scripts/test.mjs live --base https://avioweave.github.io/driving-school/"
+  },
+  "keywords": [
+    "avioweave",
+    "driving",
+    "driver-education",
+    "dmv",
+    "license",
+    "spaced-repetition"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/driving-school.git"
+  },
+  "homepage": "https://avioweave.github.io/driving-school/",
+  "bugs": {
+    "url": "https://github.com/avioweave/driving-school/issues"
+  }
+}
