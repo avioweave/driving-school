@@ -7,6 +7,7 @@ import winterDriving from './winter-driving/index.js';
 import distractedDrivingAwareness from './distracted-driving-awareness/index.js';
 import workZoneSafety from './work-zone-safety/index.js';
 import schoolBusStopLaw from './school-bus-stop-law/index.js';
+import trafficStopsSafety from './traffic-stops-safety/index.js';
 
 export const COURSES = [
   licenseLadder,
@@ -14,7 +15,8 @@ export const COURSES = [
   winterDriving,
   distractedDrivingAwareness,
   workZoneSafety,
-  schoolBusStopLaw
+  schoolBusStopLaw,
+  trafficStopsSafety
 ];
 
 // Courses shown only with ?dev in the address (work in progress).

@@ -117,6 +117,21 @@ Virginia, Virginia DOT/DMV public pages, and NHTSA.gov \u2014 not memory.
 - [Virginia DMV: School Bus Safety](https://www.dmv.virginia.gov/safety/programs/school-bus) \u2014 amber vs. red
   flashing lights, and that the stop requirement can still apply even if the warning lights have not yet activated.
 
+## Traffic stops: what to expect and how to stay safe (`traffic-stops-safety`)
+
+Scoped explicitly to civilian-facing public-safety material only (a state DMV manual's own "if you're pulled
+over" section) \u2014 never framed from a law-enforcement-tactics angle. Drawn from:
+
+- [Virginia DMV Driver's Manual (dmv39)](https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf),
+  Section 3: Safe Driving \u2014 the "Stopping" subsection ("at the direction of a police officer," and the
+  Class 4 felony for causing a fatal pursuit by not stopping) and the "Traffic Stops" subsection (remain calm;
+  pull to the side and park; stay in the vehicle unless asked out; flashers, and interior lights at night; turn
+  off engine/radio/devices; roll down the window; keep seat belts fastened; hands in plain view, preferably on
+  the wheel; no movements that look like reaching or hiding something; carry license/registration/insurance and
+  reach for them slowly with one hand on the wheel; ask to see ID if the officer is in an unmarked car or not in
+  uniform; answer questions fully and save disagreement for court; signing the citation is not an admission of
+  guilt, and refusing to sign may lead to arrest or being required to go to the police station).
+
 ## Other catalog topics (planned, not yet built)
 
 - **CDL basics and endorsements**: 49 CFR Part 383 (FMCSA) \u2014 not yet fact-checked line by line; flagged as
@@ -128,9 +143,6 @@ Virginia, Virginia DOT/DMV public pages, and NHTSA.gov \u2014 not memory.
 - **Noncommercial Class A/B and trailer towing**: 49 CFR 383.3 (noncommercial exemptions) and Code of Virginia
   Title 46.2 \u2014 not yet sourced.
 - **International Driving Permit (IDP)**: US Department of State and AAA/AATA public pages \u2014 not yet sourced.
-- **Traffic stops: what to expect and how to stay safe**: scoped explicitly to civilian-facing public-safety
-  material only (a state DMV manual's own "if you're pulled over" section, plus NHTSA.gov public guidance) \u2014
-  see the "Scope note" in the README. Not yet built or sourced.
 - **Bicycles, mopeds and e-bikes**: Code of Virginia Title 46.2 and 16 CFR 1512.2 (CPSC low-speed electric
   bicycle definition) \u2014 not yet sourced line by line.
 

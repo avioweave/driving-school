@@ -30,3 +30,16 @@ but never generated or wired into the site until now. This is the repo's
 - Verified: `npm run test:all` passes (73/73) on a fresh clone; live Pages
   demo (`https://avioweave.github.io/driving-school/`) shows the real banner
   at the top of the landing page with zero console errors.
+
+## Traffic stops: what to expect and how to stay safe (built out)
+
+- Built the previously-"planned" `traffic-stops-safety` course (7th real course in the driving pack, up from 6):
+  `packs/driving/courses/traffic-stops-safety/index.js`, 9 items across 3 groups (before you stop / while
+  you're stopped / documents and the citation), sourced live from the Virginia DMV Driver's Manual (dmv39),
+  Section 3's "Stopping" and "Traffic Stops" subsections. Scoped explicitly to civilian-facing public-safety
+  material, never a law-enforcement-tactics angle, per the repo's standing scope note.
+- Wired into `packs/driving/courses/index.js` (COURSES array) and `packs/driving/catalog.json` (status
+  `planned` \u2192 `building`, cover bullets and sources updated to match the real content). Art (640/1280 webp)
+  already existed under `packs/driving/art/` from an earlier asset drop, so no new image work was needed.
+  Updated `docs/SOURCES.md` with the real citations and removed the stale "not yet built or sourced" note.
+- Verified: fresh clone + `npm run test:all` passing; see this session's run for the count.

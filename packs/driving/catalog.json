@@ -228,19 +228,20 @@
       "id": "traffic-stops-safety",
       "title": "Traffic stops: what to expect and how to stay safe",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "other-ways",
       "summary": "A civilian-facing explainer, from the driver's own side: signal, pull right, stay in the vehicle, hands visible, license and registration ready.",
-      "notes": "Planned: public-safety material only, sourced from state DMV manuals' own \"if you're pulled over\" sections and NHTSA public guidance \u2014 never framed from a law-enforcement-tactics angle.",
+      "notes": "",
       "cover": [
-        "Signal and pull over safely",
-        "What to expect, step by step",
-        "Your documents and your rights"
+        "Stopping when an officer signals you",
+        "Pulling over to a safe spot and staying in your vehicle",
+        "Flashers, interior lights at night, and turning off devices",
+        "Keeping your hands in plain view",
+        "Producing documents, and what signing the citation means"
       ],
       "related": [],
       "sources": [
-        "Virginia DMV Driver's Manual",
-        "NHTSA.gov"
+        "Virginia DMV Driver's Manual, Section 3: Safe Driving"
       ],
       "art": true
     },
