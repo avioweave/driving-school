@@ -2,8 +2,20 @@
 // (pack.json "courses") and reads COURSES, in teaching order. Add a course:
 // write courses/<id>/index.js and add it to the list below.
 import licenseLadder from './license-ladder/index.js';
+import defensiveDriving from './defensive-driving/index.js';
+import winterDriving from './winter-driving/index.js';
+import distractedDrivingAwareness from './distracted-driving-awareness/index.js';
+import workZoneSafety from './work-zone-safety/index.js';
+import schoolBusStopLaw from './school-bus-stop-law/index.js';
 
-export const COURSES = [licenseLadder];
+export const COURSES = [
+  licenseLadder,
+  defensiveDriving,
+  winterDriving,
+  distractedDrivingAwareness,
+  workZoneSafety,
+  schoolBusStopLaw
+];
 
 // Courses shown only with ?dev in the address (work in progress).
 export const DEV_COURSES = [];

@@ -43,6 +43,13 @@
       "order": 4,
       "art": null,
       "line": "No license required, but real rules: bicycles, mopeds, e-bikes, and what to expect in a traffic stop."
+    },
+    {
+      "slug": "safety",
+      "title": "Safe driving & road conditions",
+      "order": 5,
+      "art": null,
+      "line": "Skills every driver needs regardless of license class: space cushions, winter roads, distraction, work zones, and school buses."
     }
   ],
   "paths": [
@@ -59,7 +66,12 @@
         "noncommercial-towing",
         "idp",
         "traffic-stops-safety",
-        "bicycles-mopeds-ebikes"
+        "bicycles-mopeds-ebikes",
+        "defensive-driving",
+        "winter-driving",
+        "distracted-driving-awareness",
+        "work-zone-safety",
+        "school-bus-stop-law"
       ]
     }
   ],
@@ -250,6 +262,130 @@
       "sources": [
         "Code of Virginia Title 46.2",
         "16 CFR 1512.2 (CPSC low-speed electric bicycle definition)"
+      ],
+      "art": true
+    },
+    {
+      "id": "defensive-driving",
+      "title": "Defensive driving basics",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "Space cushions, the 2-3-4 second following-distance rule, and what to do when a hazard \u2014 or a tailgater \u2014 shows up.",
+      "notes": "",
+      "cover": [
+        "The 2-3-4 second following-distance rule",
+        "How to measure your own following distance",
+        "Building a space cushion on every side",
+        "What to do when someone tailgates you",
+        "Scanning ahead to see hazards early"
+      ],
+      "related": [
+        "winter-driving"
+      ],
+      "sources": [
+        "Virginia DMV Driver's Manual, Section 3: Safe Driving",
+        "NHTSA.gov"
+      ],
+      "art": true
+    },
+    {
+      "id": "winter-driving",
+      "title": "Winter driving safety",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "Clearing your whole car, black ice, winter following distance, snowplows, and what to do if you get stranded.",
+      "notes": "",
+      "cover": [
+        "Clearing your whole car, not just the windshield",
+        "Black ice: where it forms first and why",
+        "Winter following distance (about 6 seconds)",
+        "Driving near snowplows and de-icing crews",
+        "What to do if you get stranded in a storm"
+      ],
+      "related": [
+        "defensive-driving"
+      ],
+      "sources": [
+        "Virginia Department of Transportation (VDOT)",
+        "Virginia DMV Driver's Manual",
+        "NHTSA.gov"
+      ],
+      "art": true
+    },
+    {
+      "id": "distracted-driving-awareness",
+      "title": "Distracted driving awareness",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "Virginia's handheld-phone ban, what counts as \"holding\" a device, the fines, and why even a short glance away is risky.",
+      "notes": "",
+      "cover": [
+        "Virginia's handheld-device ban (\u00a7 46.2-818.2)",
+        "The listed exceptions",
+        "Fines: first offense, repeat offense, work zones",
+        "Legal navigation-app use",
+        "The three kinds of distraction"
+      ],
+      "related": [
+        "work-zone-safety"
+      ],
+      "sources": [
+        "Code of Virginia \u00a7 46.2-818.2",
+        "Virginia DMV: Distracted Driving",
+        "NHTSA.gov"
+      ],
+      "art": true
+    },
+    {
+      "id": "work-zone-safety",
+      "title": "Work zone safety",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "Virginia's work-zone speeding and moving-violation fines, why they rise for repeat offenses, and how to drive through a work zone safely.",
+      "notes": "",
+      "cover": [
+        "What legally makes a \"highway work zone\"",
+        "Work-zone speeding fines",
+        "Moving-violation fines, first and repeat offense",
+        "Merging early for a lane closure",
+        "The work-zone handheld-phone penalty"
+      ],
+      "related": [
+        "distracted-driving-awareness"
+      ],
+      "sources": [
+        "Code of Virginia \u00a7 46.2-878.1",
+        "Code of Virginia \u00a7 46.2-808.3",
+        "FHWA.dot.gov"
+      ],
+      "art": true
+    },
+    {
+      "id": "school-bus-stop-law",
+      "title": "School bus stop law",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "When you must stop for a stopped school bus, the divided-highway exception, and why passing illegally is reckless driving.",
+      "notes": "",
+      "cover": [
+        "Stopping from any direction",
+        "How long you must remain stopped",
+        "Illegally passing is reckless driving",
+        "The divided-highway exception",
+        "Amber vs. red warning lights"
+      ],
+      "related": [
+        "license-ladder"
+      ],
+      "sources": [
+        "Code of Virginia \u00a7 46.2-859",
+        "Code of Virginia \u00a7\u00a7 46.2-1089, 46.2-1090",
+        "Virginia DMV: School Bus Safety"
       ],
       "art": true
     }

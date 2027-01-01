@@ -11,11 +11,13 @@
 A US driver's-licensing trainer that runs in your browser, built on the same drill engine as
 [AvioWeave Ground School](https://github.com/avioweave/ground-school) (flight training) and
 [AvioWeave Boating School](https://github.com/avioweave/boating-school) (boating safety). Each course drills one
-piece of driver know-how until it sticks. Course 1, **Noncommercial license ladder**, is a complete, playable
-course on Virginia's learner's permit \u2192 provisional license \u2192 standard license path, plus what a Virginia
-"restricted license" actually is. The rest of the catalog (CDL basics and endorsements, motorcycle licensing,
-chauffeur/livery, noncommercial towing, the International Driving Permit, traffic-stop safety awareness, and
-bicycles/mopeds/e-bikes) is listed as planned, the way Ground School and Boating School list "Coming soon" courses.
+piece of driver know-how until it sticks. Six courses are complete and playable: **Noncommercial license ladder**
+(Virginia's learner's permit \u2192 provisional license \u2192 standard license path, plus what a Virginia "restricted
+license" actually is) and five general driver-safety courses \u2014 **Defensive driving basics**, **Winter driving
+safety**, **Distracted driving awareness**, **Work zone safety**, and **School bus stop law**. The rest of the
+catalog (CDL basics and endorsements, motorcycle licensing, chauffeur/livery, noncommercial towing, the
+International Driving Permit, traffic-stop safety awareness, and bicycles/mopeds/e-bikes) is listed as planned,
+the way Ground School and Boating School list "Coming soon" courses.
 
 Live: https://avioweave.github.io/driving-school/
 
@@ -58,6 +60,22 @@ Virginia DMV's own public pages \u2014 fetched live, not from memory; see [docs/
   DMV-)granted restricted license, issued only after a suspension or revocation, for specific purposes like work
   or medical care. A separate DMV farm use placard exempts certain farm vehicles from *registration*, which is
   unrelated to driver licensing. See [docs/SOURCES.md](docs/SOURCES.md), "A correction made during fact-checking."
+
+## Courses 2\u20136: driver safety and road conditions
+
+Five more courses, sourced live from the Code of Virginia, Virginia DOT/DMV, and NHTSA.gov \u2014 see
+[docs/SOURCES.md](docs/SOURCES.md) for the exact sections cited:
+
+- **Defensive driving basics** \u2014 the 2-3-4 second following-distance rule, building a space cushion, and what
+  to do when a hazard (or a tailgater) shows up.
+- **Winter driving safety** \u2014 clearing your whole car (not just the windshield), black ice, winter following
+  distance, driving near snowplows, and what to do if you get stranded.
+- **Distracted driving awareness** \u2014 Virginia's handheld-phone ban (Code of Virginia \u00a7 46.2-818.2), its
+  exceptions, the fines (including the work-zone penalty), and why even a short glance away is risky.
+- **Work zone safety** \u2014 Virginia's work-zone speeding and moving-violation fines, why they rise for repeat
+  offenses, and how to drive through a work zone safely.
+- **School bus stop law** \u2014 when you must stop for a stopped school bus (Code of Virginia \u00a7 46.2-859), the
+  divided-highway exception, and why passing illegally is reckless driving.
 
 ## Catalog (planned topics)
 
@@ -138,8 +156,8 @@ python3 -m http.server 8000      # or any static file server
 ## Tests
 
 ```sh
-npm test                                        # unit tests: pack manifests, the license-ladder course's facts and contract
-npm run test:course -- license-ladder           # + the license-ladder course's own browser suite (needs Playwright + Chromium)
+npm test                                        # unit tests: pack manifests, every course's facts and contract
+npm run test:course -- license-ladder           # + a specific course's own browser suite (needs Playwright + Chromium)
 npm run test:framework                          # the platform suite (packs, rounds, breaks, Progress) on the starter pack
 npm run test:all                                # everything
 ```

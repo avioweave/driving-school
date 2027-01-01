@@ -1,7 +1,7 @@
 {
   "name": "@avioweave/driving-school",
-  "version": "0.1.0",
-  "description": "AvioWeave Driving School (working codename, not yet confirmed by Lewis Moten). A browser driver's-licensing trainer: the noncommercial license ladder now, with CDL, motorcycle, towing, IDP and more on the way. Part of the AvioWeave family.",
+  "version": "0.2.0",
+  "description": "AvioWeave Driving School (working codename, not yet confirmed by Lewis Moten). A browser driver's-licensing trainer: the noncommercial license ladder and five driver-safety courses (defensive driving, winter driving, distracted driving, work zones, school buses) now, with CDL, motorcycle, towing, IDP and more on the way. Part of the AvioWeave family.",
   "type": "module",
   "files": [
     "src/",

@@ -55,6 +55,68 @@ license mechanism and explicitly corrects the farm-license assumption, rather th
 Other states do have true agricultural/hardship permit classes for minors; if a future course adds a
 state-comparison track, that difference should be called out explicitly rather than assumed to apply to Virginia.
 
+## Courses 2\u20136: safety-and-conditions topics
+
+Facts in each of these courses are checked against the current (fetched live, Jan 2027) text of the Code of
+Virginia, Virginia DOT/DMV public pages, and NHTSA.gov \u2014 not memory.
+
+### Defensive driving basics (`packs/driving/courses/defensive-driving/index.js`)
+- [Virginia DMV Driver's Manual, Section 3: Safe Driving](https://www.dmv.virginia.gov/sites/default/files/forms/dmv39d.pdf)
+  \u2014 the speed-based 2/3/4-second following-distance rule, how to measure following distance against a fixed
+  point, when to add distance (large vehicles, bad weather, heavy traffic, exiting an expressway, motorcycles/
+  bicycles, being tailgated), stopping far enough back to see the vehicle ahead's rear tires, and typical hand/foot
+  response times.
+- [NHTSA.gov: Road Safety](https://www.nhtsa.gov/road-safety) \u2014 general defensive-driving framing (anticipating
+  hazards and other drivers' mistakes).
+
+### Winter driving safety (`packs/driving/courses/winter-driving/index.js`)
+- [Virginia Department of Transportation: Winter weather driver safety](https://www.vdot.virginia.gov/travel-traffic/driver-safety/weather/)
+  \u2014 clearing the whole vehicle (not just the windshield), following snowplows/spreaders at a safe distance,
+  not using cruise control or overdrive on snow/ice, and what to do if stranded (hazard lights, stay with the
+  vehicle, run the engine/heater ~10 minutes/hour with a cracked window and a cleared exhaust pipe).
+- [Virginia DMV news release: Remove Snow from Vehicles before Driving](https://dmv.virginia.gov/safety/news/news.asp?id=7782)
+  \u2014 the recommended 6-second winter following distance (roughly double the normal 3-second baseline).
+- [Virginia DOT: Winter weather (snow removal/black ice page)](https://vdot.virginia.gov/media/vdotvirginiagov/travel-and-traffic/driver-safety/weather/Snow-Removal-FAQ_acc.pdf)
+  \u2014 black ice forming first on bridges/overpasses/ramps, and the 30\u201345-second slipperiness window after a
+  de-icing crew sprays pavement.
+- [NHTSA: Winter driving tips](https://www.nhtsa.gov/winter-driving-tips).
+
+### Distracted driving awareness (`packs/driving/courses/distracted-driving-awareness/index.js`)
+- [Code of Virginia \u00a7 46.2-818.2 \u2014 Use of handheld personal communications devices](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-818.2/)
+  \u2014 the all-driver handheld ban effective Jan. 1, 2021; the listed exceptions (emergency-vehicle operators on
+  duty, lawfully parked/stopped, reporting an emergency, amateur/CB radio, certain VDOT safety/incident-management
+  operators); the $125 first-offense fine (with a driver-improvement-clinic option on a first offense only), the
+  $250 second/later-offense fine, and the mandatory $250 work-zone fine.
+- [Virginia DMV: Distracted Driving](https://www.dmv.virginia.gov/safety/programs/drinking/distracted-driving) \u2014
+  confirms the effective date and that navigation use is allowed only without holding the device and without
+  entering data into it while moving.
+- [NHTSA: Distracted Driving](https://www.nhtsa.gov/risky-driving/distracted-driving) \u2014 the visual/manual/
+  cognitive distraction framework.
+
+### Work zone safety (`packs/driving/courses/work-zone-safety/index.js`)
+- [Code of Virginia \u00a7 46.2-878.1 \u2014 Maximum speed limits in highway work zones](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-878.1/)
+  \u2014 the legal definition of a "highway work zone," the up-to-$500 fine for exceeding a marked work-zone speed
+  limit with workers present, and the preserved ability to prosecute reckless driving separately.
+- [Code of Virginia \u00a7 46.2-808.3 \u2014 Violations committed within a highway work zone](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-808.3/)
+  \u2014 the $300 minimum fine for a first-offense moving violation in a marked, worker-present work zone, rising
+  to $500 for a later offense and $750 when that later offense falls within the same 12 months as another one.
+- \u00a7 46.2-818.2(E) (above) \u2014 the mandatory $250 work-zone handheld-device fine.
+- [FHWA: Work zone safety](https://www.fhwa.dot.gov/workzones/) \u2014 general work-zone driving practice (merging
+  early for a lane closure, extra space and attention).
+
+### School bus stop law (`packs/driving/courses/school-bus-stop-law/index.js`)
+- [Code of Virginia \u00a7 46.2-859 \u2014 Passing a stopped school bus; prima facie evidence](https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-859/)
+  \u2014 the stop-from-any-direction requirement, remaining stopped until all passengers are clear and the bus
+  moves again, the reckless-driving classification (up to 12 months in jail and/or up to a $2,500 fine, plus
+  possible license suspension/vehicle impoundment), the divided-highway exception (a real physical barrier or
+  unpaved median, not a painted line), and the school-property crossing-guard exception.
+- [Code of Virginia \u00a7 46.2-1089 \u2014 Paint and lettering on school bus](https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1089/)
+  and [\u00a7 46.2-1090 \u2014 School bus warning devices](https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1090/)
+  \u2014 the yellow paint/8-inch-lettering/warning-device requirements that legally make a vehicle a "school bus"
+  under the stop law.
+- [Virginia DMV: School Bus Safety](https://www.dmv.virginia.gov/safety/programs/school-bus) \u2014 amber vs. red
+  flashing lights, and that the stop requirement can still apply even if the warning lights have not yet activated.
+
 ## Other catalog topics (planned, not yet built)
 
 - **CDL basics and endorsements**: 49 CFR Part 383 (FMCSA) \u2014 not yet fact-checked line by line; flagged as

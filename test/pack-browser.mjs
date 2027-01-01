@@ -96,7 +96,7 @@ export default async function platformSuite(t) {
   await page.goto(t.base + '#/progress');
   await appReady(page);
   const pv = await page.evaluate(() => ({ view: window.groundSchool.state.view, title: document.title, rows: document.querySelectorAll('.prog-row').length }));
-  t.check('driving #/progress: opens and shows one row per released course', pv.view === 'progress' && /AvioWeave Driving School/.test(pv.title) && pv.rows === 1, JSON.stringify(pv));
+  t.check('driving #/progress: opens and shows one row per released course', pv.view === 'progress' && /AvioWeave Driving School/.test(pv.title) && pv.rows === 6, JSON.stringify(pv));
   await page.goto(t.base);
   await appReady(page);
   const bars = await page.evaluate(() => [...document.querySelectorAll('#course-cards a.course-card')].map((c) => !!c.querySelector('.pbar-wrap')));
