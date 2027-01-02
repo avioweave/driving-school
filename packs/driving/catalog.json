@@ -168,20 +168,27 @@
     },
     {
       "id": "chauffeur-livery",
-      "title": "Chauffeur / livery / for-hire",
+      "title": "Chauffeur & livery driving (Virginia TNC rules)",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "specialty",
-      "summary": "State-specific added requirements for taxi, limo and rideshare-for-hire driving \u2014 this varies a lot by state.",
-      "notes": "Planned: flagged clearly as state-by-state, not one national rule.",
+      "summary": "Virginia repealed its own chauffeur's license in 1989; today's closest livery rulebook is the rideshare/TNC statute \u2014 prearranged rides, annual background rechecks, and permanent vs. time-limited disqualifiers.",
+      "notes": "",
       "cover": [
-        "Where chauffeur permits apply",
-        "How it differs from a personal license",
-        "Rideshare vs. taxi/limo rules"
+        "Why Virginia has no separate chauffeur's license anymore",
+        "Prearranged-only rides, matched via a digital platform",
+        "Electronic-fare rule and its narrow paratransit exception",
+        "Annual background recheck duty (not just at hiring)",
+        "Permanent vs. 7-year vs. 3-year disqualifiers",
+        "Mandatory zero-tolerance drug/alcohol policy"
       ],
-      "related": [],
+      "related": [
+        "license-ladder",
+        "traffic-stops-safety"
+      ],
       "sources": [
-        "State DMV/TNC regulations (varies by state)"
+        "Code of Virginia \u00a7 46.2-338 (repealed)",
+        "Code of Virginia \u00a7\u00a7 46.2-2099.48, 46.2-2099.49"
       ],
       "art": true
     },

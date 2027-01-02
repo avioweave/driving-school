@@ -220,9 +220,32 @@ law.lis.virginia.gov (Virginia's official state law portal):
   controlled by the towing driver, regardless of CDL status; narrow exemptions for farm
   produce hauling, registration-exempt trailers, and repair/repossession/emergency tows.
 
+## Chauffeur & livery driving (`chauffeur-livery`)
+
+Facts checked against the current text of the Code of Virginia, Title 46.2, fetched live from
+law.lis.virginia.gov (Virginia's official state law portal) \u2014 Virginia only, not a generic
+national rule.
+
+- [\u00a7 46.2-338 \u2014 Repealed](https://law.lis.virginia.gov/vacode/46.2-338/) \u2014 Virginia's former
+  separate "chauffeur's license" requirement was repealed by Acts 1989, c. 705; there is no
+  current standalone chauffeur's license in Virginia.
+- [\u00a7 46.2-2099.48 \u2014 General operational requirements for transportation network companies and
+  TNC partners](https://law.lis.virginia.gov/vacode/46.2-2099.48/) \u2014 rides must be prearranged and
+  matched through the company's digital platform (no street hails); fares run through the
+  platform electronically, with a narrow transit-paratransit exception; a TNC with knowledge of a
+  violation must remove the partner from its platform for at least one year.
+- [\u00a7 46.2-2099.49 \u2014 Requirements for TNC partners; mandatory background screening; drug and
+  alcohol policy](https://law.lis.virginia.gov/vacode/46.2-2099.49/) \u2014 the 21-years-old/valid-
+  license baseline; criminal history, driving history, and sex-offender-registry checks required
+  before authorization AND at least annually after; a permanent bar for a sex-offender-registry
+  listing or an ever-committed violent felony (no lookback window); a 7-year lookback for other
+  felonies, DUI-family offenses, certain license revocations, assault on a transportation worker,
+  and protective-order violations; a shorter 3-year lookback for 3+ moving violations, eluding
+  police, reckless driving, driving without a valid license, and chemical-test refusal; and a
+  mandatory zero-tolerance drug/alcohol policy with published notice.
+
 ## Other catalog topics (planned, not yet built)
 
-- **Chauffeur/livery**: varies by state; not yet sourced for any specific state.
 - **International Driving Permit (IDP)**: US Department of State and AAA/AATA public pages \u2014 not yet sourced.
 - **Bicycles, mopeds and e-bikes**: Code of Virginia Title 46.2 and 16 CFR 1512.2 (CPSC low-speed electric
   bicycle definition) \u2014 not yet sourced line by line.
