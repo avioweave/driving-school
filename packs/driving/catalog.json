@@ -104,10 +104,10 @@
       "id": "cdl-basics",
       "title": "Commercial Driver's License (CDL) basics",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "commercial",
       "summary": "Class A, B and C: the weight and passenger thresholds that decide which CDL class you need, and the knowledge/skills test structure.",
-      "notes": "Planned: Class A (combination \u226926,001 lb GCWR towing a trailer >10,000 lb), Class B (single vehicle \u226926,001 lb GVWR), Class C (placarded hazmat or 16+ passengers, under the A/B weight threshold) \u2014 49 CFR 383.91.",
+      "notes": "",
       "cover": [
         "Class A vs. B vs. C",
         "Why the weight thresholds exist",

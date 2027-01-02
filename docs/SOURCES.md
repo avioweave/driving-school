@@ -132,12 +132,33 @@ over" section) \u2014 never framed from a law-enforcement-tactics angle. Drawn f
   uniform; answer questions fully and save disagreement for court; signing the citation is not an admission of
   guilt, and refusing to sign may lead to arrest or being required to go to the police station).
 
+## Commercial Driver's License (CDL) basics (`cdl-basics`)
+
+Facts checked against the current (fetched live, Jan 2027) text of 49 CFR Part 383 (FMCSA) on eCFR \u2014 federal
+minimum standards only, not any one state's own CDL manual:
+
+- [49 CFR 383.91 \u2014 Commercial motor vehicle groups](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91)
+  \u2014 Group A (combination vehicle: GCWR \u2265 26,001 lb, towing a unit over 10,000 lb GVWR), Group B (heavy
+  straight vehicle: single vehicle \u2265 26,001 lb GVWR), Group C (small vehicle: under the A/B thresholds but
+  designed for 16+ passengers including the driver, or used to transport placarded hazardous materials).
+- [49 CFR 383.111 \u2014 Required knowledge](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-G/section-383.111)
+  \u2014 the 20 general knowledge areas every CMV operator must be tested on.
+- [49 CFR 383.113 \u2014 Required skills](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-G/section-383.113)
+  \u2014 pre-trip inspection skills (identifying safety-related parts and what to check on each) and basic vehicle
+  control skills (starting/stopping smoothly, backing straight and on a curve, turning, shifting).
+- [49 CFR 383.25 \u2014 Commercial learner's permit (CLP)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-B/section-383.25)
+  \u2014 the CLP as a precondition to a first CDL or a skills-test-requiring upgrade, and the 14-day minimum hold
+  before the CDL skills test is allowed.
+- [49 CFR 383.21 \u2014 Number of drivers' licenses](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-B/section-383.21)
+  \u2014 the absolute one-license-at-a-time rule for anyone who operates a CMV.
+- [49 CFR 383.93 \u2014 Endorsements](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.93)
+  \u2014 the three endorsements a CLP may ever carry (P, S, N); all other federal endorsements are CDL-only.
+
 ## Other catalog topics (planned, not yet built)
 
-- **CDL basics and endorsements**: 49 CFR Part 383 (FMCSA) \u2014 not yet fact-checked line by line; flagged as
-  "planned" in the catalog for that reason. Per the project's standing rule, CDL class letters, endorsement
-  letters and weight thresholds will be fetched live from the current eCFR text when that course is built, never
-  reconstructed from memory.
+- **CDL endorsements**: 49 CFR Part 383 (FMCSA) \u2014 not yet fact-checked line by line; flagged as "planned" in
+  the catalog for that reason. Per the project's standing rule, endorsement letters and weight thresholds will
+  be fetched live from the current eCFR text when that course is built, never reconstructed from memory.
 - **Motorcycle (Class M)**: Virginia DMV Driver's Manual, motorcycle chapter \u2014 not yet sourced.
 - **Chauffeur/livery**: varies by state; not yet sourced for any specific state.
 - **Noncommercial Class A/B and trailer towing**: 49 CFR 383.3 (noncommercial exemptions) and Code of Virginia
