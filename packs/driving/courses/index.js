@@ -13,6 +13,7 @@ import cdlEndorsements from './cdl-endorsements/index.js';
 import motorcycleClassM from './motorcycle-class-m/index.js';
 import noncommercialTowing from './noncommercial-towing/index.js';
 import chauffeurLivery from './chauffeur-livery/index.js';
+import idp from './idp/index.js';
 
 export const COURSES = [
   licenseLadder,
@@ -26,7 +27,8 @@ export const COURSES = [
   cdlEndorsements,
   motorcycleClassM,
   noncommercialTowing,
-  chauffeurLivery
+  chauffeurLivery,
+  idp
 ];
 
 // Courses shown only with ?dev in the address (work in progress).

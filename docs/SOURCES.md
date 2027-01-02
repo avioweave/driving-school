@@ -244,9 +244,25 @@ national rule.
   police, reckless driving, driving without a valid license, and chemical-test refusal; and a
   mandatory zero-tolerance drug/alcohol policy with published notice.
 
+## International Driving Permit (IDP) (`idp`)
+
+Facts checked against AAA's own published IDP program page, fetched live from aaa.com/vacation/idpf.html
+\u2014 AAA states its own U.S. Department of State authorization and program rules there; this is the
+US-issued IDP (for US license holders), not every country's own domestic international-permit scheme.
+
+- [AAA \u2014 International Driving Permit program page](https://www.aaa.com/vacation/idpf.html) \u2014 an IDP
+  translates a driver's license into 10 languages and is not a license itself; it is only valid when
+  carried together with a valid driver's license, and AAA issues one only to holders of a valid U.S.
+  driver's license; AAA is one of two organizations (with the American Automobile Touring Alliance,
+  AATA) authorized by the U.S. Department of State to issue IDPs; an IDP accompanying a US license can
+  only be issued in the USA; it cannot be issued more than six months in advance of the desired
+  effective date; the standard IDP covers South America except Brazil, which requires an IADP instead
+  for stays of 180 days or longer.
+- [1949 Geneva Convention on Road Traffic (United Nations)](https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11)
+  \u2014 the treaty underlying the roughly 150-country international recognition of the IDP.
+
 ## Other catalog topics (planned, not yet built)
 
-- **International Driving Permit (IDP)**: US Department of State and AAA/AATA public pages \u2014 not yet sourced.
 - **Bicycles, mopeds and e-bikes**: Code of Virginia Title 46.2 and 16 CFR 1512.2 (CPSC low-speed electric
   bicycle definition) \u2014 not yet sourced line by line.
 
