@@ -147,18 +147,22 @@
       "id": "motorcycle-class-m",
       "title": "Motorcycle (Class M)",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "specialty",
-      "summary": "The separate motorcycle skills test and permit restrictions, plus lane positioning and countersteering basics.",
+      "summary": "How Virginia licenses a motorcycle as a classification on a regular license, the special exam, the two-fail training rule, and the helmet/passenger rules once riding.",
       "notes": "Content-only: no claim this app satisfies any state's required motorcycle training course.",
       "cover": [
-        "Motorcycle permit vs. endorsement",
-        "Lane positioning",
-        "Countersteering basics"
+        "Classification on a license, not a separate card",
+        "Special written + road test",
+        "Two failed road tests: training course required",
+        "Helmet and eye protection rules, all ages",
+        "Passenger seating rules"
       ],
-      "related": [],
+      "related": [
+        "license-ladder"
+      ],
       "sources": [
-        "Virginia DMV Driver's Manual (motorcycle chapter)"
+        "Code of Virginia Title 46.2, \u00a7\u00a7 46.2-328, 46.2-337, 46.2-909, 46.2-910"
       ],
       "art": true
     },

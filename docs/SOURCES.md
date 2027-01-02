@@ -172,9 +172,32 @@ API was used instead) \u2014 federal minimum standards only:
   security risk, or the applicant holds a valid TWIC; renewal (and the TSA screening with it) is required at
   least every 5 years.
 
+## Motorcycle (Class M) (`motorcycle-class-m`)
+
+Facts checked against the current text of the Code of Virginia, Title 46.2, fetched live from
+law.lis.virginia.gov (Virginia's official state law portal) \u2014 Virginia only, not a generic
+national rule:
+
+- [\u00a7 46.2-328 \u2014 Endorsements, classifications, and restrictions](https://law.lis.virginia.gov/vacode/46.2-328/)
+  \u2014 motorcycle driving is a classification/endorsement added to the regular driver's license;
+  Virginia issues no separate standalone "Class M" license document.
+- [\u00a7 46.2-337 \u2014 Examination and road test required for license to operate motorcycle](https://law.lis.virginia.gov/vacode/46.2-337/)
+  \u2014 the special written-material-plus-road-test exam required before driving a motorcycle on a
+  Virginia highway; separate, distinct road tests for two-wheeled vs. three-wheeled motorcycles;
+  failing the road test twice bars the classification until completing a licensed rider safety
+  training course; the Commissioner may waive the written and/or road test for a course graduate.
+- [\u00a7 46.2-910 \u2014 Motorcycle and autocycle operators to wear helmets, etc.](https://law.lis.virginia.gov/vacode/46.2-910/)
+  \u2014 every operator and passenger must wear a protective helmet meeting a Snell/ANSI-type standard,
+  with no age exemption; the operator must also have eye protection (face shield/glasses/goggles)
+  or a windshield/safety glass; selling a non-compliant helmet for Virginia highway use is a Class 4
+  misdemeanor.
+- [\u00a7 46.2-909 \u2014 Riding on motorcycles, generally](https://law.lis.virginia.gov/vacode/46.2-909/)
+  \u2014 a passenger may ride only if the motorcycle is designed to carry more than one person, on a
+  proper seat with a footrest; the operator must ride seated on the permanent seat except briefly
+  standing on the footpegs when safety requires it.
+
 ## Other catalog topics (planned, not yet built)
 
-- **Motorcycle (Class M)**: Virginia DMV Driver's Manual, motorcycle chapter \u2014 not yet sourced.
 - **Chauffeur/livery**: varies by state; not yet sourced for any specific state.
 - **Noncommercial Class A/B and trailer towing**: 49 CFR 383.3 (noncommercial exemptions) and Code of Virginia
   Title 46.2 \u2014 not yet sourced.
