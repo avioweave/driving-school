@@ -154,11 +154,26 @@ minimum standards only, not any one state's own CDL manual:
 - [49 CFR 383.93 \u2014 Endorsements](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.93)
   \u2014 the three endorsements a CLP may ever carry (P, S, N); all other federal endorsements are CDL-only.
 
+## CDL endorsements (`cdl-endorsements`)
+
+Facts checked against the current (fetched live, Jan 2027) text of 49 CFR Part 383 (FMCSA) on eCFR, via the
+eCFR versioner API (ecfr.gov's own site blocks automated browser access with a CAPTCHA, so the structured XML
+API was used instead) \u2014 federal minimum standards only:
+
+- [49 CFR 383.93 \u2014 Endorsements](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.93)
+  \u2014 the five endorsement categories (double/triple trailers, passenger, tank vehicle, hazardous materials,
+  school bus) and which test(s) each requires: double/triple trailers, tank vehicle and hazardous materials each
+  need a knowledge test only; passenger and school bus each need a knowledge test AND a skills test.
+- [49 CFR 383.153 \u2014 Information on the CLP and CDL documents and applications](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-J/section-383.153)
+  \u2014 the letter codes printed on the CDL itself: T (double/triple trailers), P (passenger), N (tank vehicle),
+  H (hazardous materials), X (tank vehicle + hazardous materials combined), S (school bus).
+- [49 CFR 383.141 \u2014 Hazardous materials endorsement: general](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-I/section-383.141)
+  \u2014 a State may not issue/renew/upgrade/transfer an H endorsement unless TSA determines the applicant is not a
+  security risk, or the applicant holds a valid TWIC; renewal (and the TSA screening with it) is required at
+  least every 5 years.
+
 ## Other catalog topics (planned, not yet built)
 
-- **CDL endorsements**: 49 CFR Part 383 (FMCSA) \u2014 not yet fact-checked line by line; flagged as "planned" in
-  the catalog for that reason. Per the project's standing rule, endorsement letters and weight thresholds will
-  be fetched live from the current eCFR text when that course is built, never reconstructed from memory.
 - **Motorcycle (Class M)**: Virginia DMV Driver's Manual, motorcycle chapter \u2014 not yet sourced.
 - **Chauffeur/livery**: varies by state; not yet sourced for any specific state.
 - **Noncommercial Class A/B and trailer towing**: 49 CFR 383.3 (noncommercial exemptions) and Code of Virginia

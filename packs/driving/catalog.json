@@ -126,10 +126,10 @@
       "id": "cdl-endorsements",
       "title": "CDL endorsements",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "commercial",
       "summary": "H, N, P, S, T and X: what each endorsement actually certifies, and why H requires a TSA background check.",
-      "notes": "Planned: H (hazardous materials, TSA background check required), N (tank vehicles), P (passenger), S (school bus, requires P), T (double/triple trailers), X (H+N combined).",
+      "notes": "",
       "cover": [
         "H, N, P, S, T, X letters",
         "What each certifies",

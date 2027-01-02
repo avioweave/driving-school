@@ -9,6 +9,7 @@ import workZoneSafety from './work-zone-safety/index.js';
 import schoolBusStopLaw from './school-bus-stop-law/index.js';
 import trafficStopsSafety from './traffic-stops-safety/index.js';
 import cdlBasics from './cdl-basics/index.js';
+import cdlEndorsements from './cdl-endorsements/index.js';
 
 export const COURSES = [
   licenseLadder,
@@ -18,7 +19,8 @@ export const COURSES = [
   workZoneSafety,
   schoolBusStopLaw,
   trafficStopsSafety,
-  cdlBasics
+  cdlBasics,
+  cdlEndorsements
 ];
 
 // Courses shown only with ?dev in the address (work in progress).
