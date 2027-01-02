@@ -221,19 +221,24 @@
       "id": "idp",
       "title": "International Driving Permit (IDP)",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "specialty",
       "summary": "What an IDP actually is (a translation document, not a separate license), who issues it in the US, and when it's required abroad.",
-      "notes": "Planned.",
+      "notes": "",
       "cover": [
-        "What an IDP is (and isn't)",
-        "Who issues it in the US (AAA/AATA)",
-        "When it's actually required"
+        "A translation of your license, not a separate license",
+        "Only valid alongside a current US driver's license",
+        "1949 Geneva Convention on Road Traffic recognition",
+        "Only two US-authorized issuers (AAA and AATA)",
+        "Six-month advance-issuance cap",
+        "Brazil's IADP exception for stays of 180+ days"
       ],
-      "related": [],
+      "related": [
+        "license-ladder"
+      ],
       "sources": [
-        "US Department of State",
-        "AAA"
+        "AAA \u2014 International Driving Permit program page",
+        "1949 Geneva Convention on Road Traffic (United Nations)"
       ],
       "art": true
     },
