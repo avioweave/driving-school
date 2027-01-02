@@ -196,11 +196,33 @@ national rule:
   proper seat with a footrest; the operator must ride seated on the permanent seat except briefly
   standing on the footpegs when safety requires it.
 
+## Noncommercial Class A/B and trailer towing (`noncommercial-towing`)
+
+Facts checked against 49 CFR \u00a7 383.5, fetched live from law.cornell.edu's e-CFR mirror
+(Cornell Legal Information Institute), and the Code of Virginia, Title 46.2, fetched live from
+law.lis.virginia.gov (Virginia's official state law portal):
+
+- [49 CFR \u00a7 383.5 \u2014 Definitions](https://www.law.cornell.edu/cfr/text/49/383.5)
+  \u2014 the federal Group A commercial motor vehicle (CMV) threshold: gross combination weight
+  rating (GCWR) of 26,001 lb or more, inclusive of a towed unit with a gross vehicle weight
+  rating (GVWR) of more than 10,000 lb; both conditions required together.
+- [\u00a7 46.2-341.4 \u2014 Definitions](https://law.lis.virginia.gov/vacode/46.2-341.4/)
+  \u2014 Virginia's CDL statute mirrors the identical 26,001 lb / 10,000 lb weight thresholds,
+  applying "whether or not it is used in a commercial or profit-making activity," but then
+  excludes (1) personal/recreational use by an individual, (2) a narrowly-qualified farm
+  vehicle (farmer-controlled, exclusive farm use, not a common/contract carrier, within 150
+  miles), and (3) vehicles operated for military purposes \u2014 three separate exclusions.
+- [\u00a7 46.2-1068 \u2014 Emergency or parking brakes](https://law.lis.virginia.gov/vacode/46.2-1068/)
+  \u2014 every motor vehicle and combination, except motorcycles/autocycles, needs a parking/
+  emergency brake adequate to hold it on any grade it operates on.
+- [\u00a7 46.2-1070 \u2014 Brakes on trailers](https://law.lis.virginia.gov/vacode/46.2-1070/)
+  \u2014 any trailer/semitrailer/towed vehicle of 3,000 lb or more gross weight needs brakes
+  controlled by the towing driver, regardless of CDL status; narrow exemptions for farm
+  produce hauling, registration-exempt trailers, and repair/repossession/emergency tows.
+
 ## Other catalog topics (planned, not yet built)
 
 - **Chauffeur/livery**: varies by state; not yet sourced for any specific state.
-- **Noncommercial Class A/B and trailer towing**: 49 CFR 383.3 (noncommercial exemptions) and Code of Virginia
-  Title 46.2 \u2014 not yet sourced.
 - **International Driving Permit (IDP)**: US Department of State and AAA/AATA public pages \u2014 not yet sourced.
 - **Bicycles, mopeds and e-bikes**: Code of Virginia Title 46.2 and 16 CFR 1512.2 (CPSC low-speed electric
   bicycle definition) \u2014 not yet sourced line by line.

@@ -189,22 +189,24 @@
       "id": "noncommercial-towing",
       "title": "Noncommercial Class A/B and trailer towing",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "noncommercial",
       "summary": "The line between \"still noncommercial\" and \"now you need a CDL\": gross combination weight rating math, trailer brakes and lighting.",
-      "notes": "Planned: GCWR math, the noncommercial exemptions in 49 CFR 383.3, trailer brake and lighting basics.",
+      "notes": "",
       "cover": [
-        "GCWR math",
-        "Noncommercial exemptions",
-        "Trailer brakes and lighting"
+        "The Group A GCWR/towed-unit-GVWR math",
+        "GVWR vs. GCWR",
+        "Personal/recreational, farm, and military exclusions",
+        "Virginia's trailer brake rule (3,000 lb threshold)",
+        "Parking/emergency brake requirement for combinations"
       ],
       "related": [
         "cdl-basics",
         "license-ladder"
       ],
       "sources": [
-        "49 CFR 383.3 (FMCSA)",
-        "Code of Virginia Title 46.2"
+        "49 CFR \u00a7 383.5 (FMCSA, via law.cornell.edu e-CFR)",
+        "Code of Virginia \u00a7\u00a7 46.2-341.4, 46.2-1068, 46.2-1070"
       ],
       "art": true
     },
