@@ -261,10 +261,32 @@ US-issued IDP (for US license holders), not every country's own domestic interna
 - [1949 Geneva Convention on Road Traffic (United Nations)](https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-1&chapter=11)
   \u2014 the treaty underlying the roughly 150-country international recognition of the IDP.
 
-## Other catalog topics (planned, not yet built)
+## Bicycles, mopeds and e-bikes (`bicycles-mopeds-ebikes`)
 
-- **Bicycles, mopeds and e-bikes**: Code of Virginia Title 46.2 and 16 CFR 1512.2 (CPSC low-speed electric
-  bicycle definition) \u2014 not yet sourced line by line.
+Facts checked against the Code of Virginia's own published text, fetched live from law.lis.virginia.gov
+(the Virginia Law Portal, Division of Legislative Automated Systems). This is Virginia's statutory
+scheme, not every state's own bicycle/moped/e-bike definitions, and is a study aid, not legal advice.
+
+- [\u00a7 46.2-100 \u2014 Definitions](https://law.lis.virginia.gov/vacode/46.2-100/) \u2014 a "bicycle" is propelled
+  solely by human power; a "moped" has a seat at least 24 inches high, a 50cc-or-less (or 1500W-or-less
+  electric/hybrid) motor, no more than 3 wheels, and a 35 mph cap, above which it is treated as a
+  motorcycle; an "electric power-assisted bicycle" has pedals, a seat, and a motor of 750 watts or less,
+  split into Class 1 (pedal-assist only, 20 mph cutoff), Class 2 (throttle allowed, 20 mph cutoff), and
+  Class 3 (pedal-assist only, 28 mph cutoff).
+- [\u00a7 46.2-904.1 \u2014 Electric power-assisted bicycles](https://law.lis.virginia.gov/vacode/46.2-904.1/)
+  \u2014 an e-bike and its rider are not subject to Virginia's driver's-license, registration, title,
+  financial-responsibility, off-highway-motorcycle, or license-plate requirements (subsection B); e-bikes
+  must still comply with the U.S. Consumer Product Safety Commission's bicycle equipment/manufacturing
+  rules at 16 C.F.R. Part 1512 and carry a classification label (subsection C); the motor must disengage
+  or cease functioning when the rider stops pedaling or applies the brakes (subsection E).
+- [\u00a7 46.2-906.1 \u2014 Local helmet ordinances](https://law.lis.virginia.gov/vacode/46.2-906.1/) \u2014
+  Virginia has no statewide bicycle/e-bike helmet law; a locality may pass its own ordinance requiring a
+  CPSC-standard helmet only for riders 14 years of age or younger, with a $25 fine suspended for
+  first-time violators or anyone who buys a qualifying helmet afterward.
+- [\u00a7 46.2-906 \u2014 Carrying articles or passengers](https://law.lis.virginia.gov/vacode/46.2-906/)
+  \u2014 no package/bundle that prevents keeping at least one hand on the handlebars; a bicycle or moped
+  may not carry more riders than it's designed for, except an adult may carry a securely attached child
+  under six.
 
 **This site is a study aid, not an official driver-education course and not a substitute for the Virginia DMV's
 (or any state's) own driver's manual, a licensed driver-training school, or legal advice.** Driver licensing law

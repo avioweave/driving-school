@@ -267,20 +267,25 @@
       "id": "bicycles-mopeds-ebikes",
       "title": "Bicycles, mopeds and e-bikes",
       "section": "curriculum",
-      "status": "planned",
+      "status": "building",
       "group": "other-ways",
-      "summary": "No license required, but real rules: where you may ride, lights at night, e-bike class definitions, helmet laws and hand signals.",
-      "notes": "Planned: federal CPSC Class 1-3 e-bike taxonomy by motor wattage/speed, but state vehicle codes diverge sharply on where each class may ride \u2014 flagged by state.",
+      "summary": "No license required for a bicycle or e-bike in Virginia, but each has its own legal definition, an e-bike has its own CPSC compliance and motor-cutoff rules, and the shared road rules (helmets, carrying limits) still apply.",
+      "notes": "",
       "cover": [
-        "Bike lane vs. road vs. sidewalk rules",
-        "Lights and reflectors at night",
-        "E-bike Class 1-3 definitions",
-        "Helmet laws and hand signals"
+        "Bicycle, moped and e-bike: three different legal definitions",
+        "Moped becomes a motorcycle above 35 mph",
+        "E-bike Class 1/2/3: pedal-only vs. throttle, 20 vs. 28 mph cutoff",
+        "E-bikes skip license/registration/title/insurance rules",
+        "E-bikes must still meet CPSC bicycle equipment standards",
+        "Helmet ordinances are local-option, ages 14 and under only"
       ],
-      "related": [],
+      "related": [
+        "license-ladder"
+      ],
       "sources": [
-        "Code of Virginia Title 46.2",
-        "16 CFR 1512.2 (CPSC low-speed electric bicycle definition)"
+        "Code of Virginia \u00a7 46.2-100 (definitions)",
+        "Code of Virginia \u00a7 46.2-904.1 (electric power-assisted bicycles)",
+        "Code of Virginia \u00a7\u00a7 46.2-906, 46.2-906.1"
       ],
       "art": true
     },
